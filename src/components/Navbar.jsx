@@ -6,7 +6,7 @@ import Logo from "./Logo";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
-  
+
   return (
     <nav className="navbar">
 
@@ -14,18 +14,31 @@ function Navbar() {
         <button
             className="menu-btn"
             onClick={() => setMenuOpen(!menuOpen)}
+            aria-label="Toggle navigation menu"
         >
-            ☰
+            {menuOpen ? "✕" : "☰"}
         </button>
 
         <div className={`nav-links ${menuOpen ? "active" : ""}`}>
 
-            <NavLink to="/">Home</NavLink>
-            <NavLink to="/destinations">Destinations</NavLink>
-            <NavLink to="/packages">Packages</NavLink>
-            <NavLink to="/about">About</NavLink>
-            <NavLink to="/contact">Contact</NavLink>
-            <NavLink to="/login">Login</NavLink>
+            <NavLink to="/" onClick={() => setMenuOpen(false)}>   
+                Home 
+            </NavLink>
+            <NavLink to="/destinations" onClick={() => setMenuOpen(false)}>
+                Destinations
+            </NavLink>
+            <NavLink to="/packages" onClick={() => setMenuOpen(false)}>
+                Packages
+            </NavLink>
+            <NavLink to="/about" onClick={() => setMenuOpen(false)}>
+                About
+            </NavLink>
+            <NavLink to="/contact" onClick={() => setMenuOpen(false)}>
+                Contact
+            </NavLink>
+            <NavLink to="/login" onClick={() => setMenuOpen(false)}>
+                Login
+            </NavLink>
 
         </div>
 
