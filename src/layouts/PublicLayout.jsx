@@ -1,13 +1,14 @@
 import { Outlet } from "react-router-dom";
+import Navbar from "../components/Navbar";
 
 function PublicLayout() {
   return (
     <>
-      {/* Navbar will go here */}
+      <Navbar />
 
       <Outlet />
 
-      {/* Footer will go here */}
+      {/* Footer will come later */}
     </>
   );
 }
