@@ -35,3 +35,47 @@
 .nav-links a.active{
     color:#38bdf8;
 }
+
+.menu-btn{
+    display:none;
+    background:none;
+    border:none;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+
+@media (max-width:768px){
+
+    .navbar{
+        padding:18px 25px;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .nav-links{
+
+        display:none;
+
+        position:absolute;
+
+        top:72px;
+        left:0;
+
+        width:100%;
+
+        background:#0f172a;
+
+        flex-direction:column;
+
+        padding:20px;
+
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+}
