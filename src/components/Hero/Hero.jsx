@@ -34,7 +34,7 @@ function Hero() {
 
       <div className="hero-image">
 
-        <img
+       <img
         src={heroImage}
         alt="Travel Hero"
         />
