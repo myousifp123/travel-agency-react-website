@@ -20,11 +20,11 @@ function Hero() {
 
         <div className="hero-buttons">
 
-          <button variant="primary">
+          <button className="primary-btn">
             Explore Packages
           </button>
 
-          <button variant="secondary">
+          <button className="secondary-btn">
             Plan My Trip
           </button>
 

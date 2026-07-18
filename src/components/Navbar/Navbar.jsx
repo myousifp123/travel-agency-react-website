@@ -2,7 +2,7 @@ import { NavLink } from "react-router-dom";
 import { useState } from "react";
 
 import "./Navbar.css";
-import Logo from "./Logo";
+import Logo from "../Logo";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
