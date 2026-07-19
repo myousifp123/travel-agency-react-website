@@ -1,0 +1,50 @@
+.feature-card {
+    background: var(--card-bg);
+    padding: 35px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: var(--shadow-medium);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-large);
+}
+
+.feature-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:linear-gradient(
+        135deg,
+        rgba(14,165,233,.18),
+        rgba(14,165,233,.08)
+    );
+    box-shadow:0 10px 25px rgba(14,165,233,.15);
+    color: var(--primary-color);
+}
+
+.feature-icon svg {
+    width: 34px;
+    height: 34px;
+}
+
+.feature-card h3 {
+    margin: 0;
+    color: var(--heading-color);
+    font-size: 24px;
+}
+
+.feature-card p {
+    color: var(--text-light);
+    line-height: 1.7;
+    margin: 0;
+}

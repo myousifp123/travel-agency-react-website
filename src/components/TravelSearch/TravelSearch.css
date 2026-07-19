@@ -121,9 +121,12 @@
     }
 
     .search-button {
+        margin-right: 8px;
         padding-bottom: 8px;
     }
-
+    .input-box{
+        margin-right: 8px;
+    }
     .search-btn{
         width:100%;
     }
