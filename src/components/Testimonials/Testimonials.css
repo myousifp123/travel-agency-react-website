@@ -1,0 +1,29 @@
+.testimonials{
+
+    padding:90px 60px;
+
+    background:#111827;
+}
+
+.testimonials-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+
+    gap:30px;
+}
+
+@media(max-width:768px){
+
+    .testimonials{
+
+        padding:70px 20px;
+    }
+
+    .testimonials-grid{
+
+        grid-template-columns:1fr;
+    }
+
+}

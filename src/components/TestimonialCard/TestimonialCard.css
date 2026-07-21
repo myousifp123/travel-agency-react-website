@@ -1,0 +1,121 @@
+.testimonial-card{
+
+    position:relative;
+
+    background:linear-gradient(
+        145deg,
+        #1f2937,
+        #111827
+    );
+
+    border-radius:22px;
+
+    padding:35px;
+
+    box-shadow:var(--shadow-medium);
+
+    transition:all .35s ease;
+
+    overflow:hidden;
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 60px rgba(0,0,0,.35);
+}
+
+/* Decorative Glow */
+
+.testimonial-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:180px;
+
+    height:180px;
+
+    top:-80px;
+
+    right:-80px;
+
+    background:rgba(14,165,233,.12);
+
+    border-radius:50%;
+
+    filter:blur(40px);
+}
+
+.quote-icon{
+
+    color:var(--primary-color);
+
+    margin-bottom:20px;
+
+    opacity:.9;
+}
+
+.testimonial-stars{
+
+    display:flex;
+
+    gap:6px;
+
+    color:#facc15;
+
+    margin-bottom:20px;
+}
+
+.testimonial-review{
+
+    color:var(--text-light);
+
+    line-height:1.8;
+
+    font-size:16px;
+
+    margin-bottom:30px;
+
+    font-style:italic;
+}
+
+.testimonial-user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+.testimonial-user img{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid var(--primary-color);
+}
+
+.testimonial-user h4{
+
+    color:var(--heading-color);
+
+    margin-bottom:5px;
+
+    font-size:18px;
+}
+
+.testimonial-user span{
+
+    color:var(--text-light);
+
+    font-size:14px;
+}
