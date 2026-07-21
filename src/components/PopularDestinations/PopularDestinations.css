@@ -1,0 +1,31 @@
+.popular-destinations{
+
+    padding:90px 60px;
+
+}
+
+.destinations-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+}
+
+@media(max-width:768px){
+
+    .popular-destinations{
+
+        padding:70px 20px;
+
+    }
+
+    .destinations-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

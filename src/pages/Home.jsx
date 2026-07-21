@@ -1,7 +1,8 @@
 import Hero from "../components/Hero/Hero";
 import TravelSearch from "../components/TravelSearch/TravelSearch";
-import FeaturedPackages from "../components/FeaturedPackages/FeaturedPackages"
-import WhyChooseUs from "../components/WhyChooseUs/WhyChooseUs"
+import FeaturedPackages from "../components/FeaturedPackages/FeaturedPackages";
+import WhyChooseUs from "../components/WhyChooseUs/WhyChooseUs";
+import PopularDestinatios from "../components/PopularDestinations/PopularDestinations";
 
 function Home() {
   return (
@@ -10,6 +11,7 @@ function Home() {
       <TravelSearch />
       <FeaturedPackages />
       <WhyChooseUs />
+      <PopularDestinatios />
     </>
   );
 }
