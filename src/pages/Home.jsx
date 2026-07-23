@@ -5,6 +5,7 @@ import WhyChooseUs from "../components/WhyChooseUs/WhyChooseUs";
 import PopularDestinatios from "../components/PopularDestinations/PopularDestinations";
 import Testimonials from "../components/Testimonials/Testimonials";
 import Newsletter from "../components/Newsletter/Newsletter";
+import Footer from "../components/Footer/Footer";
 
 function Home() {
   return (
@@ -16,6 +17,7 @@ function Home() {
       <PopularDestinatios />
       <Testimonials />
       <Newsletter />
+      <Footer />
     </>
   );
 }
