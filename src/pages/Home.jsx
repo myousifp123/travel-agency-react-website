@@ -10,13 +10,15 @@ import Footer from "../components/Footer/Footer";
 function Home() {
   return (
     <>
-      <Hero />
-      <TravelSearch />
-      <FeaturedPackages />
-      <WhyChooseUs />
-      <PopularDestinatios />
-      <Testimonials />
-      <Newsletter />
+      <main>
+        <Hero />
+        <TravelSearch />
+        <FeaturedPackages />
+        <PopularDestinatios />
+        <WhyChooseUs />
+        <Testimonials />
+        <Newsletter />
+      </main>
       <Footer />
     </>
   );

@@ -8,7 +8,6 @@
     margin-left: 12px;
     display:grid;
     grid-template-columns:2.5fr 1fr 1fr 1fr;
-/*    grid-template-columns:1.6fr auto auto; */
     gap:90px;
     align-items:start;
 }
@@ -68,13 +67,10 @@
     height: 42px;
     border-radius: 50%;
     background: rgba(255,255,255,.06);
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     color: var(--white);
-
     transition: var(--transition);
 }
 
@@ -87,11 +83,9 @@
     border-top: 1px solid rgba(255,255,255,.08);
     margin-left: 12px;
     padding: 25px 0;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     color: var(--text-light);
 }
 
@@ -99,17 +93,12 @@
     display: flex;
     align-items: center;
     gap: 8px;
-
     margin-right: 10px;
     background: transparent;
     border: none;
-
     color: var(--white);
-
     cursor: pointer;
-
     font-size: 15px;
-
     transition: var(--transition);
 }
 
@@ -135,43 +124,36 @@
 @media (max-width:768px){
 
     .footer-top{
-
         grid-template-columns:1fr;
         gap:50px;
         text-align:center;
     }
 
     .footer-links-wrapper{
-
         display:grid;
         grid-template-columns:1fr 1fr;
         gap:30px;
     }
 
     .footer-column{
-
         text-align:center;
     }
 
     .footer-column ul{
-
         display:flex;
         flex-direction:column;
         gap:12px;
     }
 
     .social-icons{
-
         justify-content:center;
     }
 
     .contact-list li{
-
         justify-content:center;
     }
 
     .footer-bottom{
-
         flex-direction:column;
         gap:18px;
         text-align:center;

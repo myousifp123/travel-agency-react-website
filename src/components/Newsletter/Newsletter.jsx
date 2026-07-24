@@ -33,10 +33,15 @@ function Newsletter() {
 
               <Mail className="input-icon" size={20} />
 
+              <label htmlFor="newsletter-email" className="sr-only">
+                  Email Address
+              </label>
+
               <input
-                type="email"
-                placeholder="Enter your email address"
-                required
+                  id="newsletter-email"
+                  type="email"
+                  placeholder="Enter your email address"
+                  required
               />
 
             </div>

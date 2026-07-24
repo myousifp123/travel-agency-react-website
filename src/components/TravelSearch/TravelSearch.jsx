@@ -30,11 +30,12 @@ function TravelSearch() {
             <form onSubmit={handleSearch}>
 
                 <div className="input-group">
-                    <label>Destination</label>
+                    <label htmlFor="destination">Destination</label>
                     <div className="input-box">
                     <MapPin className="input-icon" />
                     <select
-                    value={destination}
+                        id="destination"
+                        value={destination}
                         onChange={(e) => setDestination(e.target.value)} >
                         <option value="">Select Destination</option>
                         <option>Paris</option>
@@ -47,9 +48,10 @@ function TravelSearch() {
                 </div>
 
                 <div className="input-group">
-                    <label>Check In</label>
+                    <label htmlFor="check-in">Check In</label>
                     <div className="input-box">
                     <input
+                        id="check-in"
                         type="date"
                         value={checkIn}
                         onChange={(e) => setCheckIn(e.target.value)} />
@@ -57,9 +59,10 @@ function TravelSearch() {
                 </div>
 
                 <div className="input-group">
-                    <label>Check Out</label>
+                    <label htmlFor="check-out">Check Out</label>
                     <div className="input-box">
                     <input
+                        id="check-out"
                         type="date"
                         value={checkOut}
                         onChange={(e) => setCheckOut(e.target.value)} />
@@ -67,10 +70,11 @@ function TravelSearch() {
                 </div>
 
                 <div className="input-group">
-                    <label>Travelers</label>
+                    <label htmlFor="travelers">Travelers</label>
                     <div className="input-box">
                     <Users className="input-icon" />
                     <input
+                        id="travelers"
                         type="number"
                         min="1"
                         value={travelers}

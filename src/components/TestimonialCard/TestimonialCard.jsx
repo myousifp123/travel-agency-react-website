@@ -32,13 +32,9 @@ function TestimonialCard({ testimonial }) {
         />
 
         <div>
-
-          <h4>{testimonial.name}</h4>
-
-          <span>{testimonial.country}</span>
-
+          <span className="testimonial-name">{testimonial.name}</span>
+          <span className="testimonial-country">{testimonial.country}</span>
         </div>
-
       </div>
 
     </div>

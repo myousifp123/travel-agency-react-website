@@ -22,31 +22,32 @@ function Footer() {
 
       <div className="section-container footer-top">
 
-
         <div className="footer-column company">
-
           <Logo />
-
           <p>
             Discover unforgettable destinations, curated travel experiences,
             and exclusive holiday packages around the world.
           </p>
 
           <div className="social-icons">
-
-            <a href="#">
+            
+            <a href="#"
+               aria-label="Facebook" >
               <FaFacebookF size={20} />
             </a>
 
-            <a href="#">
+            <a href="#"
+               aria-label="Instagram" >
               <FaInstagram size={20} />
             </a>
 
-            <a href="#">
+            <a href="#"
+               aria-label="Twitter" >
               <FaTwitter size={20} />
             </a>
 
-            <a href="#">
+            <a href="#"
+               aria-label="LinkedIn" >
               <FaLinkedinIn size={20} />
             </a>
 
@@ -56,23 +57,21 @@ function Footer() {
 
         <div className="footer-links-wrapper">
             <div className="footer-column">
-
             <h3>Quick Links</h3>
 
             <ul>
 
-                <li><a href="/">Home</a></li>
-                <li><a href="/destinations">Destinations</a></li>
-                <li><a href="/packages">Packages</a></li>
-                <li><a href="/about">About</a></li>
-                <li><a href="/contact">Contact</a></li>
+                <li><a href="/" aria-label="Home" >Home</a></li>
+                <li><a href="/destinations" aria-label="Destinations" >Destinations</a></li>
+                <li><a href="/packages" aria-label="Packages" >Packages</a></li>
+                <li><a href="/about" aria-label=" About" >About</a></li>
+                <li><a href="/contact" aria-label="Contact" >Contact</a></li>
 
             </ul>
 
             </div>
 
             <div className="footer-column">
-
             <h3>Popular Destinations</h3>
 
             <ul>
@@ -89,7 +88,6 @@ function Footer() {
         </div>
         
         <div className="footer-column">
-
           <h3>Contact</h3>
 
           <ul className="contact-list">
@@ -101,16 +99,16 @@ function Footer() {
 
             <li>
               <Mail size={18} />
-            <a href="mailto:my222231@gmail.com">
-                my222231@gmail.com
-            </a>
+              <a href="mailto:my222231@gmail.com" aria-label="my222231@gmail.com" >
+                  my222231@gmail.com
+              </a>
             </li>
 
             <li>
               <Phone size={18} />
-            <a href="tel:+923023621694">
-                +92 302 3621694
-            </a>            
+              <a href="tel:+923023621694"  aria-label="+92 302 3621694" >
+                  +92 302 3621694
+              </a>            
             </li>
 
           </ul>

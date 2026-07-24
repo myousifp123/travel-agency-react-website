@@ -104,16 +104,14 @@
     border:3px solid var(--primary-color);
 }
 
-.testimonial-user h4{
-
-    color:var(--heading-color);
-
-    margin-bottom:5px;
-
-    font-size:18px;
+.testimonial-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #ffffff;
+    display: block; 
 }
 
-.testimonial-user span{
+.testimonial-country{
 
     color:var(--text-light);
 
