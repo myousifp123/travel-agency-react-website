@@ -1,5 +1,5 @@
 import PageHero from "../components/PageHero/PageHero";
-import destinationHero from "../assets/images/optimized/tropical-beach.webp";
+import destinationHero from "../assets/images/tropical-beach.png";
 
 function Destinations() {
   return (

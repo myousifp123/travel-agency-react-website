@@ -69,7 +69,7 @@
         background:#0f172a;
 
         flex-direction:column;
-
+        z-index: 1000;
         padding:20px;
 
     }
