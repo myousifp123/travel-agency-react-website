@@ -1,5 +1,4 @@
 import "./Hero.css";
-import heroImage from "../../assets/images/optimized/man-looking-at-mountains.webp";
 
 function Hero() {
   return (
@@ -35,13 +34,14 @@ function Hero() {
       <div className="hero-image">
 
        <img
-          src={heroImage}
-          alt="Travel Hero"
-          fetchPriority="high"
-          loading="eager"
-          width="473"
-          height="331"
-        />
+  
+        src="/man-looking-at-mountains.webp" 
+        alt="Travel Hero" 
+        fetchPriority="high" 
+        loading="eager" 
+        width="473" 
+        height="331" 
+      />
 
       </div>
 
