@@ -1,9 +1,9 @@
-import paris from "../assets//images/Paris.jpg";
-import bali from "../assets/images/Bali.jpg";
-import tokyo from "../assets/images/Tokyo.jpg";
-import santorini from "../assets/images/Santorini.jpg";
-import swiss from "../assets/images/SwissAlps.jpg";
-import newyork from "../assets/images/NewYork.jpg";
+import paris from "../assets//images/optimized/Paris.webp";
+import bali from "../assets/images/optimized/Bali.webp";
+import tokyo from "../assets/images/optimized/Tokyo.webp";
+import santorini from "../assets/images/optimized/Santorini.webp";
+import swiss from "../assets/images/optimized/SwissAlps.webp";
+import newyork from "../assets/images/optimized/NewYork.webp";
 
 const destinations = [
   {

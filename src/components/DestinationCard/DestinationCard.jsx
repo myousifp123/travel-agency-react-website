@@ -9,6 +9,8 @@ function DestinationCard({ destination }) {
       <img
         src={destination.image}
         alt={destination.city}
+        loading="lazy"
+        decoding="async"
       />
 
       <div className="destination-overlay">

@@ -1,11 +1,14 @@
+import { lazy, Suspense } from "react";
+
 import Hero from "../components/Hero/Hero";
 import TravelSearch from "../components/TravelSearch/TravelSearch";
 import FeaturedPackages from "../components/FeaturedPackages/FeaturedPackages";
 import WhyChooseUs from "../components/WhyChooseUs/WhyChooseUs";
 import PopularDestinatios from "../components/PopularDestinations/PopularDestinations";
 import Testimonials from "../components/Testimonials/Testimonials";
-import Newsletter from "../components/Newsletter/Newsletter";
-import Footer from "../components/Footer/Footer";
+
+const Newsletter = lazy(() => import("../components/Newsletter/Newsletter"));
+const Footer = lazy(() => import("../components/Footer/Footer"));
 
 function Home() {
   return (
@@ -17,9 +20,15 @@ function Home() {
         <PopularDestinatios />
         <WhyChooseUs />
         <Testimonials />
-        <Newsletter />
+        
+        <Suspense fallback={null}>
+          <Newsletter />
+        </Suspense>
       </main>
-      <Footer />
+
+      <Suspense fallback={null}>
+        <Footer />
+      </Suspense>
     </>
   );
 }

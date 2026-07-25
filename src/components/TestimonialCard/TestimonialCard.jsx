@@ -29,6 +29,8 @@ function TestimonialCard({ testimonial }) {
         <img
           src={testimonial.image}
           alt={testimonial.name}
+          loading="lazy"      
+          decoding="async"
         />
 
         <div>
