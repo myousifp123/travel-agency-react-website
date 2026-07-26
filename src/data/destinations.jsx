@@ -11,7 +11,9 @@ const destinations = [
     image: paris,
     city: "Paris",
     country: "France",
+    price: "$2,999",
     rating: 4.8,
+    featured: true,
   },
 
   {
@@ -19,7 +21,9 @@ const destinations = [
     image: bali,
     city: "Bali",
     country: "Indonesia",
+    price: "$2,799",
     rating: 4.9,
+    featured: true,
   },
 
   {
@@ -27,7 +31,9 @@ const destinations = [
     image: tokyo,
     city: "Tokyo",
     country: "Japan",
+    price: "$2,499",
     rating: 4.9,
+    featured: false,
   },
 
   {
@@ -35,7 +41,9 @@ const destinations = [
     image: santorini,
     city: "Santorini",
     country: "Greece",
+    price: "$2,399",
     rating: 4.8,
+    featured: false,
   },
 
   {
@@ -43,7 +51,9 @@ const destinations = [
     image: swiss,
     city: "Swiss Alps",
     country: "Switzerland",
+    price: "$3,299",
     rating: 4.9,
+    featured: true,
   },
 
   {
@@ -51,7 +61,9 @@ const destinations = [
     image: newyork,
     city: "New York",
     country: "USA",
+    price: "$3,599",
     rating: 4.7,
+    featured: false,
   },
 ];
 
