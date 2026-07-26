@@ -1,4 +1,6 @@
 import PageHero from "../components/PageHero/PageHero";
+import DestinationFilter from "../components/DestinationFilter/DestinationFilter";
+import Footer from "../components/Footer/Footer"
 import destinationHero from "../assets/images/tropical-beach.png";
 
 function Destinations() {
@@ -10,6 +12,8 @@ function Destinations() {
         backgroundImage={destinationHero}
         breadcrumb="Destinations"
       />
+      <DestinationFilter />
+      <Footer />
     </>
   );
 }
