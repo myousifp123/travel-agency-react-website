@@ -5,6 +5,7 @@ import destinationHero from "../assets/images/tropical-beach.png";
 import DestinationGrid from "../components/DestinationGrid/DestinationGrid";
 import WhyChooseUs from "../components/WhyChooseUs/WhyChooseUs";
 import destinationFeatures from ".././data/destinationFeatures";
+import DestinationTestimonials from "../components/DestinationTestimonials/DestinationTestimonials";
 
 function Destinations() {
   return (
@@ -23,6 +24,7 @@ function Destinations() {
         subtitle="From exotic beaches to iconic cities, we make planning your next adventure simple, secure, and unforgettable."
         features={destinationFeatures}
       />
+      <DestinationTestimonials />
       </main>
       <Footer />
     </>

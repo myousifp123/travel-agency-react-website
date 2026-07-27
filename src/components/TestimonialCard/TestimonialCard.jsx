@@ -8,8 +8,14 @@ function TestimonialCard({ testimonial }) {
 
       <Quote className="quote-icon" size={34} />
 
-      <div className="testimonial-stars">
+      {/* Optional Destination Badge */}
+      {testimonial.destination && (
+        <span className="testimonial-destination">
+          {testimonial.destination}
+        </span>
+      )}
 
+      <div className="testimonial-stars">
         {[...Array(testimonial.rating)].map((_, index) => (
           <Star
             key={index}
@@ -17,7 +23,6 @@ function TestimonialCard({ testimonial }) {
             fill="currentColor"
           />
         ))}
-
       </div>
 
       <p className="testimonial-review">
@@ -29,14 +34,20 @@ function TestimonialCard({ testimonial }) {
         <img
           src={testimonial.image}
           alt={testimonial.name}
-          loading="lazy"      
+          loading="lazy"
           decoding="async"
         />
 
         <div>
-          <span className="testimonial-name">{testimonial.name}</span>
-          <span className="testimonial-country">{testimonial.country}</span>
+          <span className="testimonial-name">
+            {testimonial.name}
+          </span>
+
+          <span className="testimonial-country">
+            {testimonial.country}
+          </span>
         </div>
+
       </div>
 
     </div>
