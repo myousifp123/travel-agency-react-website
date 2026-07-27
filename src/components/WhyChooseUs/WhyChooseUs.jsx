@@ -1,28 +1,35 @@
 import "./WhyChooseUs.css";
 
-import FeatureCard from "../FeatureCard/FeatureCard";
-import features from "../../data/features";
-
-function WhyChooseUs() {
+function WhyChooseUs({ title, subtitle, features }) {
   return (
     <section className="why-choose-us">
-        
-      <div className="section-title">
-        <h2>Why Choose Us</h2>
-        <p>
-          We make every journey memorable with premium service,
-          expert planning and exceptional customer support.
-        </p>
-      </div>
 
-      <div className="features-grid">
-        {features.map((feature) => (
-          <FeatureCard
-            key={feature.id}
-            icon={feature.icon}
-            title={feature.title}
-            description={feature.description} />
-        ))}
+      <div className="container">
+
+        <div className="section-title">
+          <h2>{title}</h2>
+          <p>{subtitle}</p>
+        </div>
+
+        <div className="features-grid">
+
+          {features.map((feature) => (
+            <div
+              className="feature-card"
+              key={feature.id}
+            >
+              <div className="feature-icon">
+                {feature.icon}
+              </div>
+
+              <h3>{feature.title}</h3>
+
+              <p>{feature.description}</p>
+            </div>
+          ))}
+
+        </div>
+
       </div>
 
     </section>
