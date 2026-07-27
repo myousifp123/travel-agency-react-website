@@ -6,6 +6,7 @@ import DestinationGrid from "../components/DestinationGrid/DestinationGrid";
 import WhyChooseUs from "../components/WhyChooseUs/WhyChooseUs";
 import destinationFeatures from ".././data/destinationFeatures";
 import DestinationTestimonials from "../components/DestinationTestimonials/DestinationTestimonials";
+import PremiumCTA from "../components/PremiumCTA/PremiumCTA";
 
 function Destinations() {
   return (
@@ -25,6 +26,7 @@ function Destinations() {
         features={destinationFeatures}
       />
       <DestinationTestimonials />
+      <PremiumCTA />
       </main>
       <Footer />
     </>
