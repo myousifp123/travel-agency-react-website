@@ -21,7 +21,7 @@ const DestinationFilter = () => {
             placeholder="Search destination..."
           />
 
-          <select id="region-select" name="region">
+          <select id="region-select" name="region" aria-label="Select Region">
             <option>All Regions</option>
             <option>Asia</option>
             <option>Europe</option>
@@ -29,14 +29,14 @@ const DestinationFilter = () => {
             <option>Africa</option>
           </select>
 
-          <select id="budget-select" name="budget">
+          <select id="budget-select" name="budget" aria-label="Select Budget">
             <option>Any Budget</option>
             <option>Under $1000</option>
             <option>$1000 - $3000</option>
             <option>$3000+</option>
           </select>
 
-          <select id="duration-select" name="duration">
+          <select id="duration-select" name="duration" aria-label="Select Duration">
             <option>Duration</option>
             <option>1 - 3 Days</option>
             <option>4 - 7 Days</option>
