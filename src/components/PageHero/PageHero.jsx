@@ -3,12 +3,17 @@ import "./PageHero.css";
 
 function PageHero({ title, subtitle, backgroundImage, breadcrumb }) {
   return (
-    <section
-      className="page-hero"
-      style={{
-        backgroundImage: `url(${backgroundImage})`,
-      }}
-    >  
+    <section className="page-hero">
+      {backgroundImage && (
+        <img
+          src={backgroundImage}
+          alt={title || "Hero background"}
+          className="page-hero-bg"
+          fetchPriority="high"
+          loading="eager"
+        />
+      )}
+
       <div className="page-hero-overlay">
         <div className="section-container page-hero-content">
           <p className="breadcrumb">
